@@ -7,6 +7,7 @@ layout: default
 
 ## {{ page.title }}
 
+- [2027年]({{ site.baseurl }}/2027/)
 - [2026年]({{ site.baseurl }}/2026/)
 - [2025年]({{ site.baseurl }}/2025/)
 - [2024年]({{ site.baseurl }}/2024/)
