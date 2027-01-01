@@ -30,7 +30,7 @@ JDimはGPLv2の下で公開されている JD からforkしたソフトウェア
 <a name="copyright"></a>
 ### 著作権
 Copyright © 2017-2019 [yama-natuki][]  
-Copyright © 2019-2026 [JDimproved project][repository]
+Copyright © 2019-2027 [JDimproved project][repository]
 
 パッチやファイルを取り込んだ場合、それらのコピーライトは「JDimproved project」に統一します。
 

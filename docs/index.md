@@ -49,7 +49,7 @@ layout: default
 - [JDim 0.2.0-20190720](./link-20190720)
 - [JDim 0.1.0-20190122](./link-20190122)
 
-Copyright © 2019-2026 JDimproved project
+Copyright © 2019-2027 JDimproved project
 
 [dis592]: https://github.com/JDimproved/JDim/discussions/592
 [wiki-faq]: https://web.archive.org/web/20231209162353/https://ja.osdn.net/projects/jd4linux/wiki/FAQ
